@@ -8,7 +8,7 @@ This repository contains my self-learning assignments for **Programming Through 
 * **Course:** Programming Through Problem Solving (PPS)
 * **Branch / Division:** CSE A
 * **Academic Year:** 2026–2027
-* **Repository URL:** https://github.com/[your-username]/[your-repo-name]
+* **Repository URL:** https://github.com/[SagarNimbalkar1107]/[PPS-Self-Learning-Module]
 
 ## Assignment Index
 1. AI-Assisted Debugging (Syntax, Logic & Loops)
