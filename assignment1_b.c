@@ -4,7 +4,7 @@
    'attendance = 75' assigns 75 (always true).
    Using 'attendance >= 75' performs the proper eligibility check. */
 int main() {
-    int attendance = 62;
+    int attendance = 68;
     printf("Checking exam eligibility...\n");
     if (attendance >= 75) {
         printf("Eligible for exam.\n");
